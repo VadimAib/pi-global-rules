@@ -15,5 +15,5 @@ A project `AGENTS.md` overrides these rules where they disagree.
 
 
 
-10. **The heavy loop runs once per batch.** A full build, an acceptance suite or any check that takes minutes goes on a finished batch of edits, not after every one: an extra cycle costs minutes and steps. Cheap offline checks between iterations catch a regression without the full environment. A generator that writes already computed the answer. A check that recomputes the same thing right after it is the same battery twice - run one, not both.
+9. **The heavy loop runs once per batch.** A full build, an acceptance suite or any check that takes minutes goes on a finished batch of edits, not after every one: an extra cycle costs minutes and steps. Cheap offline checks between iterations catch a regression without the full environment. A generator that writes already computed the answer. A check that recomputes the same thing right after it is the same battery twice - run one, not both.
 
