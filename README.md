@@ -26,7 +26,7 @@ The full wording lives in `AGENTS.md`; this list only explains what each rule is
 
 ## Local development material
 
-Local‑only dev notes, design docs and journals live in `.dev/` – read `.dev/README.md` before starting work.
+Local‑only dev notes, design docs and journals live in `.dev/` – read `.dev/INDEX.md` before starting work.
 
 ## License
 
