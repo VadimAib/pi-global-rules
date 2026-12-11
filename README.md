@@ -23,6 +23,7 @@ The full wording lives in `AGENTS.md`; this list only explains what each rule is
 7. **One tool per job** – separate file edits, shell commands and browser work into distinct steps.
 8. **A bad call costs a step** – reuse paths/anchors from the last `read`/`grep`; don't re-read a file just to edit it.
 9. **The heavy loop runs once per batch** – run full builds/tests once per batch of edits; cheap checks in between.
+10. **Commits need a yes** – never commit or push without an explicit request; ask and stop when the task is done.
 
 ## Local development material
 
